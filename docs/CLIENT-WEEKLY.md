@@ -125,6 +125,24 @@ is now produced with every build.
 
 **No dates on any of this.** Several of them move only when a decision above lands.
 
+## Week of 19 – 25 October 2026
+
+### Wednesday 21 October — "Try a sample plan" now shows a real plan
+
+**Try it:** https://github.com/aucksy/vastuFirst/releases/download/v0.41.0/vastufirst-v0.41.0.apk
+**This is the one to install.**
+
+**The sample is now a real floor plan, read the way yours would be.** Until now "Try a sample plan"
+loaded a home drawn on the grid, so the first thing a new person tried showed coloured room boxes —
+something a home read from a plan never shows. It now opens a sample floor plan exactly as if it had
+just been read: "We read 8 rooms", North set on the plan's own picture, and then the report, with the
+plan picture and its front door on it. It still takes two taps, needs no internet, and nothing is
+sent anywhere.
+
+**The sample's score is different, because it is a different home:** 4.5 out of 10, with two rooms
+already right and five that need fixing — a fair showcase of the remedies in the full report. Homes
+you draw yourself are unchanged.
+
 ## Week of 12 – 18 October 2026
 
 ### Wednesday 14 October, late — place your rooms by tapping your own plan

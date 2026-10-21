@@ -21,8 +21,8 @@ Keep every line in plain English: what to DO, what you should SEE. No file names
 
 # VastuFirst — the three-phone pass
 
-**Build to test:** v0.40.0 (14 October 2026) —
-[download the APK](https://github.com/aucksy/vastuFirst/releases/download/v0.40.0/vastufirst-v0.40.0.apk)
+**Build to test:** v0.41.0 (21 October 2026) —
+[download the APK](https://github.com/aucksy/vastuFirst/releases/download/v0.41.0/vastufirst-v0.41.0.apk)
 
 This is the last check before the Play Store. Everything else is checked automatically on every
 build — the maths, the score, and a picture of every screen at small sizes and large text. What is
@@ -63,7 +63,7 @@ A vague "this looks off" with a screenshot is welcome — please don't talk your
 ## A · Installing and opening
 
 - [ ] **A1 · ⭐ Install over the last build without uninstalling.** With v0.36.0 on the phone and at
-      least one home saved, install v0.40.0 straight on top. Android must not ask you to uninstall,
+      least one home saved, install v0.41.0 straight on top. Android must not ask you to uninstall,
       and every saved home must still be there with the same score. If it refuses, or your homes are
       gone, stop and tell me. *(v0.37.0)*
 - [ ] **A2 · Open the app from cold.** Swipe it away from your recent apps, then open it. You should
