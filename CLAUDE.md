@@ -2,10 +2,6 @@
 
 Claude Code reads this at the start of every session and must follow it.
 
-**Owner rule (moved here from the global list, 13 Dec 2026):** anything shown about a scanned home is drawn ON the
-user's own floor-plan photo, never a new or redrawn plan image; a screenshot that uses a sample plan picture says so.
-(Full text: `D:\Brain\How I Like Things\draw-on-his-actual-floor-plan.md`.)
-
 ---
 
 ## 1. Project facts
